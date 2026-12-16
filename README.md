@@ -3,27 +3,25 @@
  Python web-scraping project that collects book information from the [Books to Scrape](https://books.toscrape.com/) practice website, processes the extracted fields, and exports the results to a CSV file for further analysis.
 
 ## Project Overview
-
-This project demonstrates how Python can automate the collection of structured information from multiple pages of a website. Using `requests` to retrieve web pages and `BeautifulSoup` to parse their HTML, the notebook extracts book details and stores them in a Pandas DataFrame.
-
-The scraper is configured to visit **50 catalogue pages** on Books to Scrape.
+This project is part of my journey as a Data Analyst. I used Python to perform web scraping, collect book information from an online website, clean and transform
+the extracted information, and save the results in CSV format. The project helped me develop practical skills in Python programming, data extraction, data manipulation, and dataset preparation for analysis.
 
 ## Project Objectives
 
-- Retrieve HTML content from multiple catalogue pages.
-- Parse the HTML and identify individual book listings.
-- Extract each book's title, price, star rating, rating category, and availability.
-- Convert prices and ratings into analysis-friendly numeric values.
-- Organise the collected records in a Pandas DataFrame.
-- Export the dataset to a CSV file for reuse.
-
+- Learn how to scrape data from websites using Python.
+- Extract information from multiple web pages.
+- Understand HTML structures using BeautifulSoup.
+- Clean and transform extracted data.
+- Convert extracted information into a Pandas DataFrame.
+- Export the final dataset into CSV format.
+- Develop practical Python skills for data analytics.
+- 
 ## Website and Data Source
 
 - **Website:** [Books to Scrape](https://books.toscrape.com/)
 - **Catalogue pages targeted:** `https://books.toscrape.com/catalogue/page-1.html` through `page-50.html`
 - **Purpose:** Books to Scrape is a practice website intended for learning web scraping.
 
-Please check the website's terms and access guidance before adapting this code to another website. Use responsible request rates and do not bypass access controls.
 
 ## Data Fields Collected
 
