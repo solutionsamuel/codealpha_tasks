@@ -59,7 +59,7 @@ web-scraping-books/
 ```
 
 `CodeAlpha_Web_Scraping.csv` is created when the export cell runs. Add the generated CSV to the repository if you intend to publish the dataset, and confirm that redistribution is appropriate.
-
+ 
 ## Getting Started
 
 ### 1. Clone the repository
@@ -70,24 +70,9 @@ cd YOUR-REPOSITORY
 ```
 
 Replace the URL and folder name with your actual GitHub repository details.
-
-### 2. Create and activate a virtual environment (recommended)
-
-**Windows**
-
-```bash
-python -m venv venv
-venv\Scripts\activate
 ```
 
-**macOS / Linux**
-
-```bash
-python3 -m venv venv
-source venv/bin/activate
-```
-
-### 3. Install the required libraries
+### 2. Install the required libraries
 
 The notebook includes this installation command:
 
@@ -107,7 +92,7 @@ Alternatively, install the packages together:
 pip install requests beautifulsoup4 pandas numpy scipy seaborn matplotlib jupyter
 ```
 
-### 4. Open the notebook
+### 3. Open the notebook
 
 Start Jupyter Notebook:
 
@@ -189,7 +174,7 @@ By completing this project, I practised:
 **Emmanuel Samuel**  
 Python | Data Analytics | Web Scraping
 
-- **GitHub:** [Add your GitHub profile link]
+- **GitHub:** [https://github.com/solutionsamuel]
 - **LinkedIn:** [www.linkedin.com/in/samsolutionanalyst]
 
 ## Acknowledgements
