@@ -3,7 +3,7 @@
  Python web-scraping project that collects book information from the [Books to Scrape](https://books.toscrape.com/) practice website, processes the extracted fields, and exports the results to a CSV file for further analysis.
 
 ## Project Overview
-This project is part of my journey as a Data Analyst. I used Python to perform web scraping, collect book information from an online website, clean and transform
+This project is part of my internship journey with codAlph as a Data Analyst . I used Python to perform web scraping, collect book information from an online website, clean and transform
 the extracted information, and save the results in CSV format. The project helped me develop practical skills in Python programming, data extraction, data manipulation, and dataset preparation for analysis.
 
 ## Project Objectives
