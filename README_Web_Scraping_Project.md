@@ -184,7 +184,7 @@ By completing this project, I practised:
 **Emmanuel Samuel**  
 Python | Data Analytics | Web Scraping
 
-- **GitHub:** []
+- **GitHub:** [https://github.com/solutionsamuel]
 - **LinkedIn:** [www.linkedin.com/in/samsolutionanalyst]
 
 ## Acknowledgements
